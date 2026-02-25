@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escalize — Assessoria Comercial para Óticas</title>
+  <meta name="description"
+    content="Transforme sua ótica em uma máquina de vendas. Assessoria comercial especializada no setor óptico." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- PARTICLES CANVAS -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ===== NAVEGAÇÃO ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <img src="LOGO ESCALIZE (1080 x 1080 px).png" alt="Escalize" class="nav-logo" />
+      <ul class="nav-links">
+        <li><a href="#situacao">Cenário</a></li>
+        <li><a href="#problema">Desafios</a></li>
+        <li><a href="#implicacao">Impacto</a></li>
+        <li><a href="#solucao">Solução</a></li>
+        <li><a href="#metodo-nucleo">Método</a></li>
+        <li><a href="#resultados">Resultados</a></li>
+      </ul>
+      <a href="#cta" class="nav-cta">Agendar Reunião</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <img src="LOGO ESCALIZE (1080 x 1080 px).png" alt="Escalize" class="hero-logo animate-on-scroll" />
+      <h1 class="hero-title animate-on-scroll">
+        <span class="typing-text" id="typing-target"></span>
+        <span class="cursor">|</span>
+      </h1>
+      <p class="hero-subtitle animate-on-scroll">Assessoria comercial especializada em transformar óticas em
+        <strong>máquinas de vendas previsíveis</strong>.
+      </p>
+      <a href="#situacao" class="hero-btn animate-on-scroll">
+        Descubra Como
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 5v14M19 12l-7 7-7-7" />
+        </svg>
+      </a>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SITUAÇÃO (S) ===== -->
+  <section id="situacao" class="section">
+    <div class="container">
+      <div class="section-badge animate-on-scroll">CENÁRIO ATUAL</div>
+      <h2 class="section-title animate-on-scroll">O mercado óptico está <span class="gradient-text">em
+          transformação</span></h2>
+      <p class="section-desc animate-on-scroll">O setor movimenta bilhões por ano, mas a maioria das óticas ainda opera
+        com métodos ultrapassados de venda e gestão.</p>
+
+      <div class="cards-grid">
+        <div class="situation-card animate-on-scroll">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20V10" />
+              <path d="M18 20V4" />
+              <path d="M6 20v-4" />
+            </svg>
+          </div>
+          <h3>Concorrência Crescente</h3>
+          <p>Redes, franquias e e-commerces ópticos avançam agressivamente, comprimindo as margens das óticas
+            independentes.</p>
+        </div>
+
+        <div class="situation-card animate-on-scroll">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 6v6l4 2" />
+            </svg>
+          </div>
+          <h3>Cliente Mais Exigente</h3>
+          <p>O consumidor pesquisa online, compara preços e espera uma experiência premium que a maioria das óticas não
+            entrega.</p>
+        </div>
+
+        <div class="situation-card animate-on-scroll">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <line x1="19" y1="8" x2="19" y2="14" />
+              <line x1="22" y1="11" x2="16" y2="11" />
+            </svg>
+          </div>
+          <h3>Equipe Sem Método</h3>
+          <p>Vendedores operam no improviso, sem script de vendas, sem follow-up e sem metas claras de conversão.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROBLEMA (P) ===== -->
+  <section id="problema" class="section section-dark">
+    <div class="container">
+      <div class="section-badge badge-danger animate-on-scroll">OS DESAFIOS</div>
+      <h2 class="section-title animate-on-scroll">As dores que <span class="text-danger">travam o crescimento</span> da
+        sua ótica</h2>
+      <p class="section-desc animate-on-scroll">Você reconhece algum desses cenários no seu dia-a-dia?</p>
+
+      <div class="problems-grid">
+        <div class="problem-card animate-on-scroll">
+          <div class="problem-number">01</div>
+          <h3>Vendas Imprevisíveis</h3>
+          <p>Faturamento que oscila sem controle. Meses bons seguidos de meses ruins, sem entender o porquê.</p>
+          <div class="problem-glow"></div>
+        </div>
+
+        <div class="problem-card animate-on-scroll">
+          <div class="problem-number">02</div>
+          <h3>Ticket Médio Baixo</h3>
+          <p>Clientes comprando apenas o básico. Lentes multifocais, tratamentos premium e armações de grife ficam na
+            prateleira.</p>
+          <div class="problem-glow"></div>
+        </div>
+
+        <div class="problem-card animate-on-scroll">
+          <div class="problem-number">03</div>
+          <h3>Clientes Não Voltam</h3>
+          <p>Sem estratégia de recompra, o cliente troca de receita e vai para o concorrente. Zero fidelização.</p>
+          <div class="problem-glow"></div>
+        </div>
+
+        <div class="problem-card animate-on-scroll">
+          <div class="problem-number">04</div>
+          <h3>Marketing Que Não Converte</h3>
+          <p>Investe em redes sociais, mas os leads não viram consultas. O Instagram é bonito, mas o caixa não reflete.
+          </p>
+          <div class="problem-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMPLICAÇÃO (I) ===== -->
+  <section id="implicacao" class="section">
+    <div class="container">
+      <div class="section-badge badge-warning animate-on-scroll">O CUSTO DE NÃO AGIR</div>
+      <h2 class="section-title animate-on-scroll">O que acontece se <span class="text-warning">nada mudar</span>?</h2>
+      <p class="section-desc animate-on-scroll">Cada mês que passa sem uma estrutura comercial sólida, o prejuízo se
+        acumula:</p>
+
+      <div class="timeline">
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-period">Próximos 3 meses</span>
+            <h3>Perda de Market Share</h3>
+            <p>Enquanto você hesita, as óticas concorrentes com processos comerciais estruturados absorvem seus clientes
+              potenciais.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-period">Em 6 meses</span>
+            <h3>Erosão da Margem de Lucro</h3>
+            <p>Sem upsell estruturado, o ticket médio estagna. Custos sobem, margens encolhem. A operação começa a
+              sufocar.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-period">Em 12 meses</span>
+            <h3>Dependência Total do Dono</h3>
+            <p>Sem processos, o dono se torna refém da operação. Incapaz de escalar, expandir ou sequer tirar férias.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-period">Em 24 meses</span>
+            <h3>Risco Real de Fechamento</h3>
+            <p>Óticas sem diferencial competitivo e sem estrutura comercial são as primeiras a sucumbir em qualquer
+              crise.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOLUÇÃO (N — Need-Payoff) ===== -->
+  <section id="solucao" class="section section-solution">
+    <div class="solution-bg-glow"></div>
+    <div class="container">
+      <div class="section-badge badge-success animate-on-scroll">A SOLUÇÃO</div>
+      <h2 class="section-title animate-on-scroll">Apresentamos o <span class="gradient-text">Método Escalize</span> para
+        Óticas</h2>
+      <p class="section-desc animate-on-scroll">Uma assessoria comercial completa que transforma sua ótica em uma
+        operação de vendas previsível, escalável e altamente lucrativa.</p>
+
+      <div class="solution-features">
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+            </svg>
+          </div>
+          <h3>Script de Vendas Personalizado</h3>
+          <p>Roteiros validados para cada etapa: recepção, consultoria óptica, apresentação de lentes e fechamento. Seu
+            time vende com método, não com sorte.</p>
+        </div>
+
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+            </svg>
+          </div>
+          <h3>Funil de Vendas Estruturado</h3>
+          <p>Do primeiro contato ao pós-venda, cada ponto de contato é otimizado para maximizar conversão e ticket
+            médio.</p>
+        </div>
+
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <h3>Treinamento da Equipe</h3>
+          <p>Capacitação contínua em técnicas de vendas consultivas específicas para o mercado óptico. Transforme
+            atendentes em consultores.</p>
+        </div>
+
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+              <line x1="3" y1="9" x2="21" y2="9" />
+              <line x1="9" y1="21" x2="9" y2="9" />
+            </svg>
+          </div>
+          <h3>Dashboard de Indicadores</h3>
+          <p>Acompanhe em tempo real: taxa de conversão, ticket médio, recompra, performance por vendedor. Dados que
+            geram decisão.</p>
+        </div>
+
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+          </div>
+          <h3>Estratégia de Recompra</h3>
+          <p>Sistema automatizado de follow-up para trazer clientes de volta na troca de receita. Fidelização que gera
+            receita recorrente.</p>
+        </div>
+
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <h3>Posicionamento Premium</h3>
+          <p>Reposicione sua ótica como referência em consultoria visual na região. Atraia clientes que valorizam
+            qualidade, não preço.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MÉTODO NÚCLEO ===== -->
+  <section id="metodo-nucleo" class="section">
+    <div class="container">
+      <div class="section-badge badge-nucleo animate-on-scroll">MÉTODO NÚCLEO</div>
+      <h2 class="section-title animate-on-scroll">Analisamos sua ótica <span class="gradient-text">de dentro pra
+          fora</span></h2>
+      <p class="section-desc animate-on-scroll">Antes de qualquer ação externa, mergulhamos no coração da sua operação.
+        Só assim construímos uma estrutura comercial que realmente funciona.</p>
+
+      <div class="nucleo-process">
+        <div class="nucleo-step animate-on-scroll">
+          <div class="nucleo-step-number">01</div>
+          <div class="nucleo-step-content">
+            <div class="nucleo-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </div>
+            <h3>Diagnóstico Profundo</h3>
+            <p>Mapeamos cada processo interno: atendimento, jornada do cliente, mix de produtos, precificação e gestão
+              do time. Identificamos gargalos invisíveis.</p>
+          </div>
+        </div>
+
+        <div class="nucleo-connector animate-on-scroll">
+          <div class="connector-line"></div>
+        </div>
+
+        <div class="nucleo-step animate-on-scroll">
+          <div class="nucleo-step-number">02</div>
+          <div class="nucleo-step-content">
+            <div class="nucleo-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20V10" />
+                <path d="M18 20V4" />
+                <path d="M6 20v-4" />
+              </svg>
+            </div>
+            <h3>Análise de Indicadores</h3>
+            <p>Levantamos os números reais: taxa de conversão, ticket médio, tempo de atendimento, taxa de recompra.
+              Dados que revelam onde está o dinheiro escondido.</p>
+          </div>
+        </div>
+
+        <div class="nucleo-connector animate-on-scroll">
+          <div class="connector-line"></div>
+        </div>
+
+        <div class="nucleo-step animate-on-scroll">
+          <div class="nucleo-step-number">03</div>
+          <div class="nucleo-step-content">
+            <div class="nucleo-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                <polyline points="2 17 12 22 22 17" />
+                <polyline points="2 12 12 17 22 12" />
+              </svg>
+            </div>
+            <h3>Estruturação Comercial</h3>
+            <p>Redesenhamos o processo de vendas de ponta a ponta: scripts, funil, metas, rituais de gestão e
+              indicadores de performance por vendedor.</p>
+          </div>
+        </div>
+
+        <div class="nucleo-connector animate-on-scroll">
+          <div class="connector-line"></div>
+        </div>
+
+        <div class="nucleo-step animate-on-scroll">
+          <div class="nucleo-step-number">04</div>
+          <div class="nucleo-step-content">
+            <div class="nucleo-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+            </div>
+            <h3>Implementação e Acompanhamento</h3>
+            <p>Implantamos lado a lado com sua equipe e acompanhamos os resultados semana a semana. Ajustamos a rota até
+              o resultado chegar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESULTADOS ===== -->
+  <section id="resultados" class="section section-dark">
+    <div class="container">
+      <div class="section-badge animate-on-scroll">RESULTADOS REAIS</div>
+      <h2 class="section-title animate-on-scroll">Números que <span class="gradient-text">falam por si</span></h2>
+      <p class="section-desc animate-on-scroll">Resultados médios dos nossos clientes nos primeiros 6 meses de
+        assessoria:</p>
+
+      <div class="stats-grid">
+        <div class="stat-card animate-on-scroll">
+          <div class="stat-number"><span class="counter" data-target="47">0</span>%</div>
+          <div class="stat-label">Aumento no Faturamento</div>
+          <div class="stat-detail">Crescimento médio em 6 meses</div>
+        </div>
+
+        <div class="stat-card animate-on-scroll">
+          <div class="stat-number"><span class="counter" data-target="78">0</span>%</div>
+          <div class="stat-label">Aumento no Ticket Médio</div>
+          <div class="stat-detail">Mais lentes premium vendidas</div>
+        </div>
+
+        <div class="stat-card animate-on-scroll">
+          <div class="stat-number"><span class="counter" data-target="3">0</span>x</div>
+          <div class="stat-label">Mais Recompras</div>
+          <div class="stat-detail">Clientes que voltam a comprar</div>
+        </div>
+
+        <div class="stat-card animate-on-scroll">
+          <div class="stat-number"><span class="counter" data-target="92">0</span>%</div>
+          <div class="stat-label">Satisfação dos Clientes</div>
+          <div class="stat-detail">NPS acima da média do setor</div>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section id="cta" class="section section-cta">
+    <div class="cta-bg-glow"></div>
+    <div class="container">
+      <div class="cta-content animate-on-scroll">
+        <h2 class="cta-title">Pronto para <span class="gradient-text">escalar</span> sua ótica?</h2>
+        <p class="cta-desc">Agende uma consultoria estratégica gratuita e descubra quanto faturamento sua ótica está
+          deixando na mesa.</p>
+        <a href="#" class="cta-button pulse-btn" id="main-cta">
+          Agendar Reunião Estratégica
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" />
+            <path d="M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <p class="cta-note">✦ Vagas limitadas — atendemos no máximo 5 novas óticas por mês</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="container footer-content">
+      <img src="LOGO ESCALIZE (1080 x 1080 px).png" alt="Escalize" class="footer-logo" />
+      <p class="footer-text">© 2026 Escalize Assessoria Comercial. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
